@@ -1,0 +1,18 @@
+# Compiled classes and build output
+bin/
+out/
+*.class
+
+# Java IDE metadata
+.classpath
+.project
+.settings/
+.factorypath
+
+# VS Code workspace artifacts
+*.code-workspace
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db

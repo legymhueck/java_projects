@@ -1,0 +1,4 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.debug.settings.vmArgs": "--enable-native-access=javafx.graphics"
+}

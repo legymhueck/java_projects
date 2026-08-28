@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch MinesweeperApp",
+            "request": "launch",
+            "mainClass": "de.micleh.minesweeper.MinesweeperApp",
+            "vmArgs": "--enable-native-access=javafx.graphics"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch BacktrackingStart",
+            "request": "launch",
+            "mainClass": "de.micleh.backtracking.BacktrackingStart",
+            "vmArgs": "--enable-native-access=javafx.graphics"
+        }
+    ]
+}

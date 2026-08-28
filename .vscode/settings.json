@@ -1,0 +1,11 @@
+{
+    "java.project.sourcePaths": [
+        "Backtracking/src",
+        "GameOfLife/src",
+        "MineSweeper/src",
+        "Snake/src"
+    ],
+    "java.project.referencedLibraries": [
+        "**/lib/**/*.jar"
+    ]
+}
